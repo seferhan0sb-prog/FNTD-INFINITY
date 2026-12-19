@@ -76,7 +76,7 @@
                 "Cooldown": 1.5
             }
         ],
-        "Description": "Freddy's cheerful bandmate, forever associated with her love of food and her cupcake companion."
+        "Description:,"Great Splash Unit And KFC,Obtainable From Summons."
     },
     "Foxy": {
         "Type": "Melee",
@@ -116,7 +116,7 @@
                 "Cooldown": 0.75
             }
         ],
-        "Description": "The out-of-order pirate fox who lurks in Pirate Cove before making a sudden run for the office."
+        "Description": "Foxy Da Pirate Does Good Damage,Obtainable From Summons."
     },
     "Bonnie": {
         "Type": "Continuous",
@@ -156,7 +156,7 @@
                 "Cooldown": 0.1
             }
         ],
-        "Description": "Freddy's guitar-playing rabbit, one of the original animatronics haunting the pizzeria."
+        "Description": "Bonnie Da Bunny Does Good Continious Attack ,Obtainable From Summons."
     },
     "Withered Chica": {
         "Type": "Single",
@@ -195,7 +195,7 @@
                 "Cooldown": 0.9
             }
         ],
-        "Description": "A damaged version of Chica, her broken jaw and outstretched arms making her especially unsettling."
+        "Description": "Withered Version Of Chica ,Obtainable From ExclusivePack1."
     },
     "Withered Foxy": {
         "Type": "Dual",
@@ -235,7 +235,7 @@
                 "Cooldown": 0.75
             }
         ],
-        "Description": "The heavily worn pirate fox, still quick and aggressive despite his deteriorated condition."
+        "Description": "Withered Version Of Foxy ,Obtainable From ExclusivePack1."
     },
     "Withered Freddy": {
         "Type": "Continuous",
@@ -274,7 +274,7 @@
                 "Cooldown": 0.1
             }
         ],
-        "Description": "The battered former frontman, left to rust after the old pizzeria was abandoned."
+        "Description": "Withered Version Of Freddy ,Obtainable From ExclusivePack1."
     },
     "Withered Bonnie": {
         "Type": "Single",
@@ -314,7 +314,7 @@
                 "Cooldown": 0.1
             }
         ],
-        "Description": "A ruined rabbit animatronic missing much of his face, yet still relentlessly active."
+        "Description": "Withered Version Of Bonnie ,Obtainable From ExclusivePack1."
     },
     "Shadow Bonnie": {
         "Type": "AOE",
@@ -353,7 +353,7 @@
                 "Cooldown": 0.1
             }
         ],
-        "Description": "The shadowy rabbit known as RWQFSFASXC, a rare and unexplained presence in the pizzeria."
+        "Description": "Black Bonnie :D ,Obtainable If U Own All 4 WIthered Units"
     },
     "Toy Freddy": {
         "Type": "Single",
